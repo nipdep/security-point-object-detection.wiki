@@ -10,9 +10,9 @@
 
        2. Polygonal segmentation : define complex polygonal shape near the object boundaries.
    
-       3. Semantic Segmentation : define a label at every pixel , saying if there is an object what would be the its' type. [Used for masked-RCNN / YOLO-COCO models ]
+       3. Semantic Segmentation : define a label at every pixel, saying if there is an object what would be the its' type. [Used for masked-RCNN / YOLO-COCO models ]
        
-       Here, method 2. & 3. are actually masking formats for object detection.
+       Here, methods 2. & 3. are actually masking formats for object detection.
 
 # Phase-2 : Data annotation formats.
 
