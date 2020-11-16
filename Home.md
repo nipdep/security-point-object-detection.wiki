@@ -5,9 +5,9 @@ Welcome to the security-point-object-detection wiki!
   Image annotation methods suitable for the object detection.
 
        1. Bounding boxes : set a rectangle covering the selected objects. mainly there are two types
-               (x1,y1,x2,y2) -> in this format refers to coordinates of lower left corner & upper right corner.
+               (x1,y1,x2,y2) -> in this format refers to coordinates of lower left corner & upper right corner. [KITTI format]
 
-               (x,y,w,h) -> in this format (x,y) is the center of image and w & h refers to width and height 
+               (x,y,w,h) -> in this format (x,y) is the center of image and w & h refers to width and height. [normalized YOLO format] 
 
        2. Polygonal segmentation : define complex polygonal shape near the object boundaries.
    
