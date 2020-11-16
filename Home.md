@@ -100,7 +100,10 @@ there are variety of tool for data annotation. websites, offline application( co
 
 
 
-
+References :
+https://towardsdatascience.com/image-data-labelling-and-annotation-everything-you-need-to-know-86ede6c684b1
+https://towardsdatascience.com/coco-data-format-for-object-detection-a4c5eaf518c5
+https://blog.goodaudience.com/part-1-preparing-data-before-training-yolo-v2-and-v3-deepfashion-dataset-3122cd7dd884
 
 
 
