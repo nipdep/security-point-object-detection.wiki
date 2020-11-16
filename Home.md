@@ -2,7 +2,7 @@ Welcome to the security-point-object-detection wiki!
 
 # Phase-1 : data annotation types
 
-  Image annotation methods suitable for the object detection >
+  Image annotation methods suitable for the object detection 
        1. Bounding boxes : set a rectangle covering the selected objects. mainly there are two types
                (x1,y1,x2,y2) -> in this format refers to coordinates of lower left corner & upper right corner.
 
