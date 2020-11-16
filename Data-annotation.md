@@ -1,4 +1,3 @@
-Welcome to the security-point-object-detection wiki!
 
 # Phase-1 : data annotation types
 
@@ -15,13 +14,13 @@ Welcome to the security-point-object-detection wiki!
        
        Here, method 2. & 3. are actually masking formats for object detection.
 
-# Phase-2 : Training data storing types.
+# Phase-2 : Data annotation formats.
 
 ## 1. COCO (Common Object in COntext) : in COCO format there are 5 types -> { object detection, keypoint detection, stuff segmentation, panoptic segmentation, image captioning}
           here, we use .json file for annotate whole dataset. [can create seperate .json files to train, validation & test]
- ![COCO json format](https://miro.medium.com/max/390/1*riunJYd6HKeAlNeI2X-6Mg.png)
+![COCO json format](https://miro.medium.com/max/390/1*riunJYd6HKeAlNeI2X-6Mg.png)
           
-          **Terminology description in COCO format**
+**Terminology description in COCO format**
 ![template of info](https://miro.medium.com/max/875/1*uRKijcUYNpmqc9ISDLbUzg.png)
 **info :** this is used for distinguished separate versions of same dateset.
 ![template for  data set licenses](https://miro.medium.com/max/875/1*fM2jBHNOQexKlO1hLrlr7A.png)
@@ -35,7 +34,7 @@ Welcome to the security-point-object-detection wiki!
 
 ![template of defining each image properties](https://miro.medium.com/max/875/1*MzOK-eQMb0R2OuM7FdZFhg.png)
 
-**Images :** id must be an unique values over the data set. flickr_url, coco_url & data_captured are optinal.
+**Images :** id must be an unique values over the data set. flickr_url, coco_url & data_captured are optional.
 
 ![template of  object annotation](https://miro.medium.com/max/875/1*-X2_9_vgQorX6J9BF8webQ.png)
 
@@ -82,10 +81,10 @@ _object :_ there are number of this attributed same the the number of objects in
 there are variety of tool for data annotation. websites, offline application( commercial & open source), SDKs, APIs and even whole firms are specialized to data annotation  
 
 **commercial tools**
-[https://lionbridge.ai/](Lionbridge AI)
-[https://www.mturk.com/](Amazon Mechanical Turk / MTruk)
-[https://github.com/opencv/cvat](Computer Vision Annotation Tool (CVAT))
-[https://dataturks.com/](Dataturks)
+[Lionbridge AI](https://lionbridge.ai/)
+[Amazon Mechanical Turk / MTruk](https://www.mturk.com/)
+[Computer Vision Annotation Tool (CVAT)](https://github.com/opencv/cvat)
+[Dataturks](https://dataturks.com/)
 
 **online tools**_[ kind of a free]_
 [MakeSense AI](https://www.makesense.ai/)
@@ -94,9 +93,9 @@ there are variety of tool for data annotation. websites, offline application( co
 [LableImg](https://github.com/tzutalin/labelImg)
 
 **free APIs**
-[https://github.com/opencv/cvat](Docker compatible - [video / image ])
-[https://github.com/AlexeyAB/Yolo_mark](Windows & Linux compatible - [ image ])
-[https://github.com/tzutalin/labelImg](Windows, Linux & Mac compatible - [ image ])
+[Docker compatible - [video / image ]](https://github.com/opencv/cvat)
+[Windows & Linux compatible - [ image ]](https://github.com/AlexeyAB/Yolo_mark)
+[Windows, Linux & Mac compatible - [ image ]](https://github.com/tzutalin/labelImg)
 
 
 
