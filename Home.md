@@ -82,9 +82,21 @@ _object :_ there are number of this attributed same the the number of objects in
 there are variety of tool for data annotation. websites, offline application( commercial & open source), SDKs, APIs and even whole firms are specialized to data annotation  
 
 **commercial tools**
-  _
+  [https://lionbridge.ai/](Lionbridge AI)
+  [https://www.mturk.com/](Amazon Mechanical Turk / MTruk)
+  [https://github.com/opencv/cvat](Computer Vision Annotation Tool (CVAT))
+  [https://dataturks.com/](Dataturks)
 
+**online tools**_[ kind of a free]_
+  [MakeSense AI](https://www.makesense.ai/)
+  [https://gitlab.com/vgg/via](VGG image annotator)
+  [https://scalabel.ai/](Scalable)
+  [https://github.com/tzutalin/labelImg](LableImg)
 
+**free APIs**
+  [https://github.com/opencv/cvat](Docker compatible - [video / image ])
+  [https://github.com/AlexeyAB/Yolo_mark](Windows & Linux compatible - [ image ])
+  [https://github.com/tzutalin/labelImg](Windows, Linux & Mac compatible - [ image ])
 
 
 
