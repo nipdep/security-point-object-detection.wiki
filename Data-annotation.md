@@ -89,9 +89,9 @@ there are variety of tool for data annotation. websites, offline application( co
 
 **online tools**_[ kind of a free]_
 [MakeSense AI](https://www.makesense.ai/)
-[https://gitlab.com/vgg/via](VGG image annotator)
-[https://scalabel.ai/](Scalable)
-[https://github.com/tzutalin/labelImg](LableImg)
+[VGG image annotator](https://gitlab.com/vgg/via)
+[Scalable](https://scalabel.ai/)
+[LableImg](https://github.com/tzutalin/labelImg)
 
 **free APIs**
 [https://github.com/opencv/cvat](Docker compatible - [video / image ])
